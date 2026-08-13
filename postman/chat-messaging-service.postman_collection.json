@@ -1,0 +1,210 @@
+{
+  "info" : {
+    "name" : "chat-messaging-service Postman Collection",
+    "description" : "Powers in-app conversations, direct messages, and group channels with read receipts.\nThis API is used as the source specification to automatically generate\nan API Gateway proxy (Kong or Apigee) with routing, authentication,\nrate limiting, and caching policies.\n\n\nOpenAPI version: 1.0.0",
+    "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth" : {
+    "type" : "bearer",
+    "bearer" : [ {
+      "key" : "token",
+      "value" : "{{accessToken}}",
+      "type" : "string"
+    } ]
+  },
+  "variable" : [ {
+    "key" : "baseUrl",
+    "value" : "https://gateway.probestack.io/chat/v1",
+    "type" : "string",
+    "description" : "Override with the base URL of the deployed Apigee proxy."
+  }, {
+    "key" : "accessToken",
+    "value" : "",
+    "type" : "string"
+  }, {
+    "key" : "memberId",
+    "value" : "",
+    "type" : "string",
+    "description" : "Member whose channels should be returned"
+  }, {
+    "key" : "type",
+    "value" : "",
+    "type" : "string",
+    "description" : "Filter by channel type"
+  }, {
+    "key" : "channelId",
+    "value" : "",
+    "type" : "string"
+  }, {
+    "key" : "before",
+    "value" : "",
+    "type" : "string",
+    "description" : "Cursor - return messages posted before this message id"
+  }, {
+    "key" : "limit",
+    "value" : "",
+    "type" : "string"
+  }, {
+    "key" : "messageId",
+    "value" : "",
+    "type" : "string"
+  } ],
+  "item" : [ {
+    "name" : "List channels",
+    "request" : {
+      "method" : "GET",
+      "description" : "List channels\n\nResponses:\n- 200: Channels fetched successfully\n- 400: Invalid request payload or parameters.\n- 401: Missing or invalid API Key.\n- 500: Internal server error.",
+      "header" : [ ],
+      "url" : {
+        "raw" : "{{baseUrl}}/channels?memberId={{memberId}}&type={{type}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "channels" ],
+        "query" : [ {
+          "key" : "memberId",
+          "value" : "{{memberId}}",
+          "disabled" : false,
+          "description" : "Member whose channels should be returned"
+        }, {
+          "key" : "type",
+          "value" : "{{type}}",
+          "disabled" : true,
+          "description" : "Filter by channel type"
+        } ]
+      }
+    },
+    "response" : [ ]
+  }, {
+    "name" : "Create a channel",
+    "request" : {
+      "method" : "POST",
+      "description" : "Create a channel\n\nResponses:\n- 201: Channel created successfully\n- 400: Invalid request payload or parameters.\n- 401: Missing or invalid API Key.\n- 500: Internal server error.",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/channels",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "channels" ]
+      }
+    },
+    "response" : [ ]
+  }, {
+    "name" : "List messages in a channel",
+    "request" : {
+      "method" : "GET",
+      "description" : "List messages in a channel\n\nResponses:\n- 200: Messages fetched successfully\n- 401: Missing or invalid API Key.\n- 404: Resource not found.\n- 500: Internal server error.",
+      "header" : [ ],
+      "url" : {
+        "raw" : "{{baseUrl}}/channels/:channelId/messages?before={{before}}&limit={{limit}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "channels", ":channelId", "messages" ],
+        "query" : [ {
+          "key" : "before",
+          "value" : "{{before}}",
+          "disabled" : true,
+          "description" : "Cursor - return messages posted before this message id"
+        }, {
+          "key" : "limit",
+          "value" : "{{limit}}",
+          "disabled" : true
+        } ],
+        "variable" : [ {
+          "key" : "channelId",
+          "value" : "{{channelId}}"
+        } ]
+      }
+    },
+    "response" : [ ]
+  }, {
+    "name" : "Post a message",
+    "request" : {
+      "method" : "POST",
+      "description" : "Post a message\n\nResponses:\n- 201: Message posted successfully\n- 400: Invalid request payload or parameters.\n- 401: Missing or invalid API Key.\n- 404: Resource not found.\n- 500: Internal server error.",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/channels/:channelId/messages",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "channels", ":channelId", "messages" ],
+        "variable" : [ {
+          "key" : "channelId",
+          "value" : "{{channelId}}"
+        } ]
+      }
+    },
+    "response" : [ ]
+  }, {
+    "name" : "Delete a message",
+    "request" : {
+      "method" : "DELETE",
+      "description" : "Delete a message\n\nResponses:\n- 204: Message deleted successfully (no content)\n- 401: Missing or invalid API Key.\n- 404: Resource not found.\n- 500: Internal server error.",
+      "header" : [ ],
+      "url" : {
+        "raw" : "{{baseUrl}}/channels/:channelId/messages/:messageId",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "channels", ":channelId", "messages", ":messageId" ],
+        "variable" : [ {
+          "key" : "channelId",
+          "value" : "{{channelId}}"
+        }, {
+          "key" : "messageId",
+          "value" : "{{messageId}}"
+        } ]
+      }
+    },
+    "response" : [ ]
+  }, {
+    "name" : "Mark messages as read",
+    "request" : {
+      "method" : "PUT",
+      "description" : "Mark messages as read\n\nResponses:\n- 200: Read receipt updated successfully\n- 400: Invalid request payload or parameters.\n- 401: Missing or invalid API Key.\n- 404: Resource not found.\n- 500: Internal server error.",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json",
+        "type" : "text"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      },
+      "url" : {
+        "raw" : "{{baseUrl}}/channels/:channelId/receipts",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "channels", ":channelId", "receipts" ],
+        "variable" : [ {
+          "key" : "channelId",
+          "value" : "{{channelId}}"
+        } ]
+      }
+    },
+    "response" : [ ]
+  } ]
+}

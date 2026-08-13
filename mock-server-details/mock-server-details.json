@@ -1,0 +1,128 @@
+{
+  "microserviceId" : "6a7dcea7a6ecca344572b73f",
+  "mocks" : [ {
+    "id" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+    "microserviceId" : "6a7dcea7a6ecca344572b73f",
+    "specMetadataId" : "6a7dcebde3a11656ce5356a2",
+    "apiSpecName" : "Chat Messaging Service",
+    "name" : "mock-chat-messaging-service",
+    "mockServiceName" : "mock-chat-messaging-service",
+    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/mocks/mock-76b850bf",
+    "responseLatencyMs" : 0,
+    "mockUrl" : "mock-76b850bf",
+    "isPrivate" : true,
+    "delayMs" : 0,
+    "requestCount" : 6,
+    "createdAt" : "2026-08-13T14:03:53.396Z",
+    "updatedAt" : "2026-08-13T14:03:57.739Z",
+    "endpoints" : [ {
+      "id" : "59d60a80-c72c-4e14-955e-76512c7c9cdf",
+      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "path" : "/channels",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "[{\"id\":\"00000000-0000-0000-0000-000000000000\",\"type\":\"GROUP\",\"name\":\"Release war room\",\"memberIds\":[\"00000000-0000-0000-0000-000000000000\"],\"lastMessagePreview\":\"Deploy is green, closing the incident.\",\"unreadCount\":3,\"createdAt\":\"2024-01-01T00:00:00Z\",\"lastActivityAt\":\"2024-01-01T00:00:00Z\"}]",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-13T14:03:53.428Z",
+      "updatedAt" : "2026-08-13T14:03:53.429Z"
+    }, {
+      "id" : "3151276f-a181-4b9b-923f-861a09334f53",
+      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "path" : "/channels",
+      "method" : "POST",
+      "responseStatus" : 201,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"00000000-0000-0000-0000-000000000000\",\"type\":\"GROUP\",\"name\":\"Release war room\",\"memberIds\":[\"00000000-0000-0000-0000-000000000000\"],\"lastMessagePreview\":\"Deploy is green, closing the incident.\",\"unreadCount\":3,\"createdAt\":\"2024-01-01T00:00:00Z\",\"lastActivityAt\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"type\":\"GROUP\",\"name\":\"Release war room\",\"memberIds\":[\"00000000-0000-0000-0000-000000000000\"]}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-13T14:03:53.438Z",
+      "updatedAt" : "2026-08-13T14:03:53.438Z"
+    }, {
+      "id" : "01aae88a-07f0-46f0-886d-9e385987e15b",
+      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "path" : "/channels/{channelId}/messages",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"channelId\":\"00000000-0000-0000-0000-000000000000\",\"nextCursor\":\"msg_8f7e6d\",\"messages\":[{\"id\":\"00000000-0000-0000-0000-000000000000\",\"channelId\":\"00000000-0000-0000-0000-000000000000\",\"senderId\":\"00000000-0000-0000-0000-000000000000\",\"body\":\"Deploy is green, closing the incident.\",\"attachmentIds\":[\"d0c1u2m3\"],\"deleted\":false,\"postedAt\":\"2024-01-01T00:00:00Z\"}]}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-13T14:03:53.447Z",
+      "updatedAt" : "2026-08-13T14:03:53.447Z"
+    }, {
+      "id" : "b032a732-04ba-4afe-8a6e-709fabfd2f5c",
+      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "path" : "/channels/{channelId}/messages",
+      "method" : "POST",
+      "responseStatus" : 201,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"00000000-0000-0000-0000-000000000000\",\"channelId\":\"00000000-0000-0000-0000-000000000000\",\"senderId\":\"00000000-0000-0000-0000-000000000000\",\"body\":\"Deploy is green, closing the incident.\",\"attachmentIds\":[\"d0c1u2m3\"],\"deleted\":false,\"postedAt\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"senderId\":\"00000000-0000-0000-0000-000000000000\",\"body\":\"Deploy is green, closing the incident.\",\"attachmentIds\":[\"d0c1u2m3\"]}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-13T14:03:53.456Z",
+      "updatedAt" : "2026-08-13T14:03:53.457Z"
+    }, {
+      "id" : "08b5df79-97da-48ca-8ec6-2d98caf5864f",
+      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "path" : "/channels/{channelId}/messages/{messageId}",
+      "method" : "DELETE",
+      "responseStatus" : 204,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-13T14:03:53.465Z",
+      "updatedAt" : "2026-08-13T14:03:53.466Z"
+    }, {
+      "id" : "2cf271c2-1fa6-4d73-b6b3-766bf4ab2445",
+      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "path" : "/channels/{channelId}/receipts",
+      "method" : "PUT",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"channelId\":\"00000000-0000-0000-0000-000000000000\",\"memberId\":\"00000000-0000-0000-0000-000000000000\",\"lastReadMessageId\":\"00000000-0000-0000-0000-000000000000\",\"unreadCount\":0,\"updatedAt\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"memberId\":\"00000000-0000-0000-0000-000000000000\",\"lastReadMessageId\":\"00000000-0000-0000-0000-000000000000\"}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-13T14:03:53.476Z",
+      "updatedAt" : "2026-08-13T14:03:53.476Z"
+    } ]
+  } ]
+}
