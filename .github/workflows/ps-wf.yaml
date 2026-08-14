@@ -3,8 +3,7 @@ name: Apigee Platform CI
 on:
   push:
     branches:
-      - main
-
+      - feature-dev
 jobs:
   deploy:
     uses: ForgeCrux/pipeline-template/.github/workflows/apigee-v1.yaml@main
