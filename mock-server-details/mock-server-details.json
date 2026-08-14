@@ -1,23 +1,23 @@
 {
-  "microserviceId" : "6a7dcea7a6ecca344572b73f",
+  "microserviceId" : "6a7e9ec7254dc050c6999b82",
   "mocks" : [ {
-    "id" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
-    "microserviceId" : "6a7dcea7a6ecca344572b73f",
-    "specMetadataId" : "6a7dcebde3a11656ce5356a2",
+    "id" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
+    "microserviceId" : "6a7e9ec7254dc050c6999b82",
+    "specMetadataId" : "6a7e9eede3a11656ce53586a",
     "apiSpecName" : "Chat Messaging Service",
     "name" : "mock-chat-messaging-service",
     "mockServiceName" : "mock-chat-messaging-service",
-    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/mocks/mock-76b850bf",
+    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/mocks/mock-b2362380",
     "responseLatencyMs" : 0,
-    "mockUrl" : "mock-76b850bf",
+    "mockUrl" : "mock-b2362380",
     "isPrivate" : true,
     "delayMs" : 0,
     "requestCount" : 6,
-    "createdAt" : "2026-08-13T14:03:53.396Z",
-    "updatedAt" : "2026-08-13T14:03:57.739Z",
+    "createdAt" : "2026-08-14T04:54:50.878Z",
+    "updatedAt" : "2026-08-14T04:54:54.839Z",
     "endpoints" : [ {
-      "id" : "59d60a80-c72c-4e14-955e-76512c7c9cdf",
-      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "id" : "04b76c26-870f-4bce-9b49-ba8199273485",
+      "mockId" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
       "path" : "/channels",
       "method" : "GET",
       "responseStatus" : 200,
@@ -31,11 +31,11 @@
       "validationMode" : "NONE",
       "validationSchema" : null,
       "validateMethod" : true,
-      "createdAt" : "2026-08-13T14:03:53.428Z",
-      "updatedAt" : "2026-08-13T14:03:53.429Z"
+      "createdAt" : "2026-08-14T04:54:50.899Z",
+      "updatedAt" : "2026-08-14T04:54:50.899Z"
     }, {
-      "id" : "3151276f-a181-4b9b-923f-861a09334f53",
-      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "id" : "f22e400a-b617-4db3-bd4d-2e0dbf23a9c1",
+      "mockId" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
       "path" : "/channels",
       "method" : "POST",
       "responseStatus" : 201,
@@ -49,11 +49,11 @@
       "validationMode" : "NONE",
       "validationSchema" : null,
       "validateMethod" : true,
-      "createdAt" : "2026-08-13T14:03:53.438Z",
-      "updatedAt" : "2026-08-13T14:03:53.438Z"
+      "createdAt" : "2026-08-14T04:54:50.907Z",
+      "updatedAt" : "2026-08-14T04:54:50.907Z"
     }, {
-      "id" : "01aae88a-07f0-46f0-886d-9e385987e15b",
-      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "id" : "d97bb759-13f1-49df-916c-b20dfcfe13f6",
+      "mockId" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
       "path" : "/channels/{channelId}/messages",
       "method" : "GET",
       "responseStatus" : 200,
@@ -67,11 +67,11 @@
       "validationMode" : "NONE",
       "validationSchema" : null,
       "validateMethod" : true,
-      "createdAt" : "2026-08-13T14:03:53.447Z",
-      "updatedAt" : "2026-08-13T14:03:53.447Z"
+      "createdAt" : "2026-08-14T04:54:50.916Z",
+      "updatedAt" : "2026-08-14T04:54:50.916Z"
     }, {
-      "id" : "b032a732-04ba-4afe-8a6e-709fabfd2f5c",
-      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "id" : "9d1b44bd-8b21-471e-a657-854411baf536",
+      "mockId" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
       "path" : "/channels/{channelId}/messages",
       "method" : "POST",
       "responseStatus" : 201,
@@ -85,11 +85,11 @@
       "validationMode" : "NONE",
       "validationSchema" : null,
       "validateMethod" : true,
-      "createdAt" : "2026-08-13T14:03:53.456Z",
-      "updatedAt" : "2026-08-13T14:03:53.457Z"
+      "createdAt" : "2026-08-14T04:54:50.922Z",
+      "updatedAt" : "2026-08-14T04:54:50.922Z"
     }, {
-      "id" : "08b5df79-97da-48ca-8ec6-2d98caf5864f",
-      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "id" : "d2f844b5-1e67-46b5-bb16-ec25f90cfcd6",
+      "mockId" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
       "path" : "/channels/{channelId}/messages/{messageId}",
       "method" : "DELETE",
       "responseStatus" : 204,
@@ -103,11 +103,11 @@
       "validationMode" : "NONE",
       "validationSchema" : null,
       "validateMethod" : true,
-      "createdAt" : "2026-08-13T14:03:53.465Z",
-      "updatedAt" : "2026-08-13T14:03:53.466Z"
+      "createdAt" : "2026-08-14T04:54:50.928Z",
+      "updatedAt" : "2026-08-14T04:54:50.929Z"
     }, {
-      "id" : "2cf271c2-1fa6-4d73-b6b3-766bf4ab2445",
-      "mockId" : "9e5279e9-ea29-4f7d-9240-8ef4c7cf1beb",
+      "id" : "e29584d8-692d-49d7-93c7-db1a3b68ed3e",
+      "mockId" : "60b7f74a-4fd8-4cfa-b945-4994c9a364b6",
       "path" : "/channels/{channelId}/receipts",
       "method" : "PUT",
       "responseStatus" : 200,
@@ -121,8 +121,8 @@
       "validationMode" : "NONE",
       "validationSchema" : null,
       "validateMethod" : true,
-      "createdAt" : "2026-08-13T14:03:53.476Z",
-      "updatedAt" : "2026-08-13T14:03:53.476Z"
+      "createdAt" : "2026-08-14T04:54:50.936Z",
+      "updatedAt" : "2026-08-14T04:54:50.936Z"
     } ]
   } ]
 }
